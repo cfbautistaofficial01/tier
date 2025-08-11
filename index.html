@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOC Tier Structure</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+        .tier-card {
+            transition: all 0.3s ease-in-out;
+        }
+        .tier-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4">
+
+    <div class="w-full max-w-4xl mx-auto">
+        <h1 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-2">The SOC Pyramid</h1>
+        <p class="text-center text-gray-500 mb-12">A tiered approach to cybersecurity defense, from the front lines to the expert hunters.</p>
+
+        <div class="space-y-4 md:space-y-0 flex flex-col items-center">
+            <!-- Tier 3 -->
+            <div class="tier-card w-full md:w-1/2 bg-white rounded-lg shadow-md p-6 border-t-4 border-red-500">
+                <div class="flex items-center mb-4">
+                    <div class="text-3xl mr-4">🎯</div>
+                    <div>
+                        <h2 class="text-2xl font-bold text-gray-800">Tier 3 Analyst</h2>
+                        <p class="font-semibold text-red-600">Threat Hunter / The Experts</p>
+                    </div>
+                </div>
+                <ul class="list-disc list-inside text-gray-600 space-y-2">
+                    <li>Proactively hunts for hidden, advanced threats.</li>
+                    <li>Performs deep forensic analysis on security incidents.</li>
+                    <li>Conducts malware reverse engineering.</li>
+                    <li>Develops new threat detection strategies.</li>
+                </ul>
+            </div>
+
+            <!-- Tier 2 -->
+            <div class="tier-card w-full md:w-3/4 bg-white rounded-lg shadow-md p-6 border-t-4 border-blue-500">
+                <div class="flex items-center mb-4">
+                    <div class="text-3xl mr-4">🕵️</div>
+                    <div>
+                        <h2 class="text-2xl font-bold text-gray-800">Tier 2 Analyst</h2>
+                        <p class="font-semibold text-blue-600">Incident Responder / The Detectives</p>
+                    </div>
+                </div>
+                <ul class="list-disc list-inside text-gray-600 space-y-2">
+                    <li>Investigates escalated alerts from Tier 1.</li>
+                    <li>Analyzes the "how" and "why" of an attack.</li>
+                    <li>Correlates data from multiple sources to understand the full scope.</li>
+                    <li>Contains the threat and guides the remediation process.</li>
+                </ul>
+            </div>
+            
+            <!-- Tier 1 -->
+            <div class="tier-card w-full md:w-full bg-white rounded-lg shadow-md p-6 border-t-4 border-teal-500">
+                <div class="flex items-center mb-4">
+                    <div class="text-3xl mr-4">🛡️</div>
+                    <div>
+                        <h2 class="text-2xl font-bold text-gray-800">Tier 1 Analyst</h2>
+                        <p class="font-semibold text-teal-600">Alert Triage / The Front Line</p>
+                    </div>
+                </div>
+                <ul class="list-disc list-inside text-gray-600 space-y-2">
+                    <li>Monitors incoming security alerts 24/7.</li>
+                    <li>Filters out false positives ("the noise").</li>
+                    <li>Decides if an alert is a real threat ("fire or toast?").</li>
+                    <li>Opens incident tickets and escalates real threats to Tier 2.</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
